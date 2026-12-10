@@ -1,2 +1,6 @@
 sim/
 *.vcd
+*.vvp
+*.vcd
+*.out
+sim/
